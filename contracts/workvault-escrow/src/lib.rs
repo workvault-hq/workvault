@@ -111,13 +111,6 @@ fn write_job(env: &Env, job: &Job) {
     env.storage().instance().set(&DataKey::Job(job.id), job);
 }
 
-fn require_eq_address(a: &Address, b: &Address) -> Result<(), Error> {
-    if a != b {
-        return Err(Error::NotAuthorized);
-    }
-    Ok(())
-}
-
 fn safe_add(a: i128, b: i128) -> Result<i128, Error> {
     a.checked_add(b).ok_or(Error::Overflow)
 }
