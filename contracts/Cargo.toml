@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = [
+  "workvault-escrow",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+
