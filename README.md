@@ -2,7 +2,7 @@
 
 WorkVault is a **milestone-based freelance marketplace escrow** built on **Stellar + Soroban**.
 
-Clients fund escrow for a job, freelancers submit milestone work, and funds are released per milestone. If things go wrong, either party can open a dispute and a neutral arbiter resolves it.
+Clients fund escrow for a job, freelancers submit milestone work, and funds are released per milestone. If things go wrong, either party can open a dispute and a neutral arbiter can resolve it.
 
 ## Why Soroban
 
@@ -64,4 +64,3 @@ See `CONTRIBUTING.md` and `GIT_GUIDELINE.md`.
 ## License
 
 MIT — see `LICENSE`.
-

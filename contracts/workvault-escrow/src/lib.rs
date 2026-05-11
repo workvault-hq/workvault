@@ -5,7 +5,8 @@ use soroban_sdk::{
     Symbol, Vec,
 };
 
-const DAY_LEDGERS: u32 = 17_280; // ~5s ledgers
+// Approximate ledgers per day (assuming ~5s ledger close times). Used for relative milestone deadlines.
+const DAY_LEDGERS: u32 = 17_280;
 const DEFAULT_PLATFORM_FEE_BPS: u32 = 250; // 2.5%
 
 #[contracterror]
@@ -109,13 +110,6 @@ fn read_job(env: &Env, id: u64) -> Result<Job, Error> {
 
 fn write_job(env: &Env, job: &Job) {
     env.storage().instance().set(&DataKey::Job(job.id), job);
-}
-
-fn require_eq_address(a: &Address, b: &Address) -> Result<(), Error> {
-    if a != b {
-        return Err(Error::NotAuthorized);
-    }
-    Ok(())
 }
 
 fn safe_add(a: i128, b: i128) -> Result<i128, Error> {
