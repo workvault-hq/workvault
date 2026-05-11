@@ -5,7 +5,8 @@ use soroban_sdk::{
     Symbol, Vec,
 };
 
-const DAY_LEDGERS: u32 = 17_280; // ~5s ledgers
+// Approximate ledgers per day (assuming ~5s ledger close times). Used for relative milestone deadlines.
+const DAY_LEDGERS: u32 = 17_280;
 const DEFAULT_PLATFORM_FEE_BPS: u32 = 250; // 2.5%
 
 #[contracterror]
