@@ -5,7 +5,9 @@ dist
 .DS_Store
 .env
 .env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
 target
 Cargo.lock
 coverage
-
